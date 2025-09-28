@@ -1,0 +1,16 @@
+C:\Users\kutum\source\repos\Dz_Beeb_Sound_CSharp\Dz_Beeb_Sound_CSharp\bin\Debug\net8.0-windows\Dz_Beeb_Sound_CSharp.exe
+C:\Users\kutum\source\repos\Dz_Beeb_Sound_CSharp\Dz_Beeb_Sound_CSharp\bin\Debug\net8.0-windows\Dz_Beeb_Sound_CSharp.deps.json
+C:\Users\kutum\source\repos\Dz_Beeb_Sound_CSharp\Dz_Beeb_Sound_CSharp\bin\Debug\net8.0-windows\Dz_Beeb_Sound_CSharp.runtimeconfig.json
+C:\Users\kutum\source\repos\Dz_Beeb_Sound_CSharp\Dz_Beeb_Sound_CSharp\bin\Debug\net8.0-windows\Dz_Beeb_Sound_CSharp.dll
+C:\Users\kutum\source\repos\Dz_Beeb_Sound_CSharp\Dz_Beeb_Sound_CSharp\bin\Debug\net8.0-windows\Dz_Beeb_Sound_CSharp.pdb
+C:\Users\kutum\source\repos\Dz_Beeb_Sound_CSharp\Dz_Beeb_Sound_CSharp\obj\Debug\net8.0-windows\Dz_Beeb_Sound_CSharp.Form1.resources
+C:\Users\kutum\source\repos\Dz_Beeb_Sound_CSharp\Dz_Beeb_Sound_CSharp\obj\Debug\net8.0-windows\Dz_Beeb_Sound_CSharp.csproj.GenerateResource.cache
+C:\Users\kutum\source\repos\Dz_Beeb_Sound_CSharp\Dz_Beeb_Sound_CSharp\obj\Debug\net8.0-windows\Dz_Beeb_Sound_CSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kutum\source\repos\Dz_Beeb_Sound_CSharp\Dz_Beeb_Sound_CSharp\obj\Debug\net8.0-windows\Dz_Beeb_Sound_CSharp.AssemblyInfoInputs.cache
+C:\Users\kutum\source\repos\Dz_Beeb_Sound_CSharp\Dz_Beeb_Sound_CSharp\obj\Debug\net8.0-windows\Dz_Beeb_Sound_CSharp.AssemblyInfo.cs
+C:\Users\kutum\source\repos\Dz_Beeb_Sound_CSharp\Dz_Beeb_Sound_CSharp\obj\Debug\net8.0-windows\Dz_Beeb_Sound_CSharp.csproj.CoreCompileInputs.cache
+C:\Users\kutum\source\repos\Dz_Beeb_Sound_CSharp\Dz_Beeb_Sound_CSharp\obj\Debug\net8.0-windows\Dz_Beeb_Sound_CSharp.dll
+C:\Users\kutum\source\repos\Dz_Beeb_Sound_CSharp\Dz_Beeb_Sound_CSharp\obj\Debug\net8.0-windows\refint\Dz_Beeb_Sound_CSharp.dll
+C:\Users\kutum\source\repos\Dz_Beeb_Sound_CSharp\Dz_Beeb_Sound_CSharp\obj\Debug\net8.0-windows\Dz_Beeb_Sound_CSharp.pdb
+C:\Users\kutum\source\repos\Dz_Beeb_Sound_CSharp\Dz_Beeb_Sound_CSharp\obj\Debug\net8.0-windows\Dz_Beeb_Sound_CSharp.genruntimeconfig.cache
+C:\Users\kutum\source\repos\Dz_Beeb_Sound_CSharp\Dz_Beeb_Sound_CSharp\obj\Debug\net8.0-windows\ref\Dz_Beeb_Sound_CSharp.dll

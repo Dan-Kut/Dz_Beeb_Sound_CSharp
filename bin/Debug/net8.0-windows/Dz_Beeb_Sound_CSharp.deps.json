@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Dz_Beeb_Sound_CSharp/1.0.0": {
+        "runtime": {
+          "Dz_Beeb_Sound_CSharp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Dz_Beeb_Sound_CSharp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
